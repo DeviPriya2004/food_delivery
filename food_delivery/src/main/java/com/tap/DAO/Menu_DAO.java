@@ -1,0 +1,14 @@
+package com.tap.DAO;
+
+import java.util.List;
+
+import com.tap.model.Menu;
+
+public interface Menu_DAO {
+	void insertMenu(Menu menu);
+	Menu getMenu(int menuId);
+	void updateMenu(Menu menu);
+	void deleteMenu(int menuId);
+	List<Menu> getAllMenus();
+	List<Menu> getMenuByRestaurantId(int restaurantId);
+}

@@ -1,0 +1,87 @@
+@charset "UTF-8";
+/* ===== Global Styling ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9f5ff;
+}
+
+.title {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 36px;
+    font-weight: bold;
+    color: #6a0dad;
+}
+
+/* ===== Menu Container ===== */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+/* ===== Card Styling ===== */
+.menu-card {
+    width: 280px;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.menu-card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.15);
+}
+
+/* ===== Item Image ===== */
+.item-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* ===== Text Styling ===== */
+.item-name {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #4b0082;
+}
+
+.item-desc {
+    margin: 5px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.item-price {
+    color: #6a0dad;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* ===== Add to Cart Button ===== */
+.cart-btn {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #8a2be2, #6a0dad);
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cart-btn:hover {
+    background: linear-gradient(90deg, #6a0dad, #8a2be2);
+}
